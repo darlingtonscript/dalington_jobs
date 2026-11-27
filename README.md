@@ -298,6 +298,7 @@ For installation assistance, bug reports, suggestions, or custom development req
 **Developer:** Dalington Script
 
 **Discord:** [Contact Dalington Script](https://discord.com/users/930243127812431873)
+**Manual** dalingtonscript
 
 ---
 
