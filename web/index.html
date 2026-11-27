@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dalington Jobs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hud" class="hidden">
+  <div class="hud-top"><span id="hudIcon"></span><b id="hudJob"></b><span id="hudLvl" class="lvl"></span></div>
+  <div id="hudTask"></div>
+  <div class="hud-meta"><span id="hudDist"></span><span id="hudEarned"></span></div>
+  <div class="bar slim"><i id="hudXp"></i></div>
+</div>
+
+<div id="progress" class="hidden">
+  <div id="progLabel"></div>
+  <div class="bar"><i id="progFill"></i></div>
+</div>
+
+<div id="menu" class="hidden">
+  <div class="panel">
+    <div class="tape"></div>
+    <header>
+      <div>
+        <h1>Job center</h1>
+        <p id="place"></p>
+      </div>
+      <button id="closeBtn" class="icon-btn" aria-label="Close">✕</button>
+    </header>
+    <div class="body">
+      <nav id="jobs" aria-label="Jobs"></nav>
+      <section id="detail"></section>
+    </div>
+    <footer class="credit">Dalington Script · discord.com/users/930243127812431873</footer>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
